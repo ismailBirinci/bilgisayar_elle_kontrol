@@ -1,0 +1,71 @@
+('C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+ '1\\build\\hand_controller\\ElKontrol.pkg',
+ {'BINARY': True,
+  'DATA': True,
+  'EXECUTABLE': True,
+  'EXTENSION': True,
+  'PYMODULE': True,
+  'PYSOURCE': True,
+  'PYZ': False,
+  'SPLASH': True,
+  'SYMLINK': False},
+ [('pyi-contents-directory _internal', '', 'OPTION'),
+  ('PYZ-00.pyz',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\build\\hand_controller\\PYZ-00.pyz',
+   'PYZ'),
+  ('struct',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\build\\hand_controller\\localpycs\\struct.pyc',
+   'PYMODULE'),
+  ('pyimod01_archive',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\build\\hand_controller\\localpycs\\pyimod01_archive.pyc',
+   'PYMODULE'),
+  ('pyimod02_importers',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\build\\hand_controller\\localpycs\\pyimod02_importers.pyc',
+   'PYMODULE'),
+  ('pyimod03_ctypes',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\build\\hand_controller\\localpycs\\pyimod03_ctypes.pyc',
+   'PYMODULE'),
+  ('pyimod04_pywin32',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\build\\hand_controller\\localpycs\\pyimod04_pywin32.pyc',
+   'PYMODULE'),
+  ('pyiboot01_bootstrap',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\.venv\\lib\\site-packages\\PyInstaller\\loader\\pyiboot01_bootstrap.py',
+   'PYSOURCE'),
+  ('pyi_rth_inspect',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_inspect.py',
+   'PYSOURCE'),
+  ('pyi_rth_pkgutil',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_pkgutil.py',
+   'PYSOURCE'),
+  ('pyi_rth_multiprocessing',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_multiprocessing.py',
+   'PYSOURCE'),
+  ('pyi_rth_mplconfig',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth_mplconfig.py',
+   'PYSOURCE'),
+  ('pyi_rth__tkinter',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje '
+   '1\\.venv\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks\\pyi_rth__tkinter.py',
+   'PYSOURCE'),
+  ('hand_controller',
+   'C:\\bilgisayarmühendisliği\\görüntü işleme\\proje 1\\hand_controller.py',
+   'PYSOURCE')],
+ 'python310.dll',
+ True,
+ False,
+ False,
+ [],
+ None,
+ None,
+ None)
