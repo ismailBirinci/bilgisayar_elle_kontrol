@@ -1,0 +1,40 @@
+{
+    "theme": {
+        "bg_color": "#000000",
+        "fg_color": "#ff0000",
+        "btn_bg_color": "#004080",
+        "btn_fg_color": "#ffffff",
+        "close_btn_bg": "#FF6666",
+        "close_btn_fg": "#FFFFFF"
+    },
+    "menu_items": [
+        {
+            "type": "folder",
+            "name": "Tarayıcı",
+            "items": [
+                {
+                    "type": "link",
+                    "name": "GOOGLE",
+                    "url": "https://www.google.com/",
+                    "action": "browser"
+                },
+                {
+                    "type": "link",
+                    "name": "YOUTUBE",
+                    "url": "https://www.youtube.com/",
+                    "action": "browser"
+                }
+            ]
+        }
+    ],
+    "timers": {
+        "click_hold": 0.7,
+        "close_hold": 1.5,
+        "fist_hold": 0.7
+    },
+    "ring_colors": {
+        "click_color": "#22CCFF",
+        "close_color": "#FF2222",
+        "fist_color": "#fce125"
+    }
+}
